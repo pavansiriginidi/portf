@@ -43,7 +43,7 @@ const Navbar = () => {
         </div>
         <div className="navbar__socials">
           <motion.a
-            href="https://www.instagram.com/pavan_naidu_sirigineedi"
+            href="https://www.instagram.com/pavan_siriginidi/"
             target="_blank"
             rel="noreferrer"
             aria-label="Instagram"

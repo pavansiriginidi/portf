@@ -17,7 +17,7 @@ const contactLinks = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/pavan_sirigineedi",
+    href: "https://www.instagram.com/pavan_siriginidi/",
     icon: FaInstagram,
   },
   {
