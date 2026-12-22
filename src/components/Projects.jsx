@@ -22,7 +22,8 @@ const projects = [
     description:
       "A Serverless Web Application built on AWS using Lambda, API Gateway, and DynamoDB/S3 for scalable and cost-efficient deployment. The architecture eliminates traditional server management while ensuring high availability and automatic scaling.",
     image: project4,
-    demo: "",
+    demo: "https://github.com/pavansiriginidi/serverless-webapplication-on-aws",
+    demoLabel: "View on GitHub",
     tags: ["AWS", "AWS Lambda", "AWS DynamoDB"],
   },
   {
