@@ -13,7 +13,8 @@ const projects = [
     description:
       "It is a Social Media Auto-Posting AI Agent that automatically generates, schedules, and publishes content across multiple platforms. The system integrates AI-driven content creation with API-based automation to reduce manual effort and improve efficiency.",
     image: project2,
-    demo: "",
+    demo: "https://github.com/pavansiriginidi/Social-Media-AutoPosting-AI-Agent",
+    demoLabel: "View on GitHub",
     tags: ["n8n", "Webhooks", "OpenAI API", "REST API"],
   },
   {
@@ -45,7 +46,8 @@ const projects = [
     description:
       "Developed a Personal Assistant Automated Agent using n8n that automates email sending, calendar scheduling, and real-time web search via SERP API. It supports both voice and text input, delivering accurate responses through intelligent workflow automation to enhance productivity.",
     image: project5,
-    demo: "",
+    demo: "https://github.com/pavansiriginidi/personal_assistant",
+    demoLabel: "View on GitHub",
     tags: ["N8n","Docker","OpenAI API","Webhook","SERP API"],
   },
   {
@@ -121,7 +123,7 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="project-demo-btn"
                   >
-                    Live Demo
+                    {project.demoLabel || "Live Demo"}
                   </a>
                 ) : (
                   <button

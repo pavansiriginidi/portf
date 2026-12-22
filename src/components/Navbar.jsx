@@ -54,7 +54,7 @@ const Navbar = () => {
             <FaInstagram />
           </motion.a>
           <motion.a
-            href="https://www.linkedin.com/in/pavan-rama-sai-kumar-siriginidi-57b1a1372/"
+            href="https://www.linkedin.com/in/pavan-siriginidi/"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
@@ -65,7 +65,7 @@ const Navbar = () => {
             <FaLinkedinIn />
           </motion.a>
           <motion.a
-            href="https://github.com/Pavanramasaikumar"
+            href="https://github.com/pavansiriginidi"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"

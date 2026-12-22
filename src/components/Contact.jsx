@@ -7,17 +7,17 @@ import resumeFile from "../assets/resume.pdf";
 const contactLinks = [
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/pavan-rama-sai-kumar-siriginidi-57b1a1372/",
+    href: "https://www.linkedin.com/in/pavan-siriginidi/",
     icon: FaLinkedinIn,
   },
   {
     label: "GitHub",
-    href: "https://github.com/Pavanramasaikumar",
+    href: "https://github.com/pavansiriginidi",
     icon: FaGithub,
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/pavan_naidu_sirigineedi",
+    href: "https://www.instagram.com/pavan_sirigineedi",
     icon: FaInstagram,
   },
   {
